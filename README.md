@@ -1,7 +1,6 @@
 # rate-limiter-go
 
-A production-considerate rate-limited API service written in Go using only the standard library.
-
+A production-considerate rate-limited API service written in Go.
 ## Features
 
 - `POST /request` — accepts `{ user_id, payload }` and processes the request
